@@ -3,7 +3,7 @@
 ![ML](https://img.shields.io/badge/Machine_Learning-Learning-orange)
 # Hi, I'm Asadbek 👋
 
-Aspiring ML/AI Engineer and Backend Developer.
+ML/AI Engineer and Backend Developer.
 
 ## Skills
 - Python
